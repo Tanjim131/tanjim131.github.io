@@ -10,7 +10,7 @@ contact_note: >
   Best way to reach me is via email.
 email: faruk.tanjimbin@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Computer Science PhD student specializing in [YOUR_RESEARCH_AREA].
+  Tanjim Bin Faruk is a Ph.D. student in Computer Science at Colorado State University working on deep learning for Earth observation.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -67,6 +67,7 @@ og_image: # Add path to default preview image: /assets/img/preview.png
 # -----------------------------------------------------------------------------
 # Social integration
 # -----------------------------------------------------------------------------
+# NOTE: the homepage icons are read from _data/socials.yml; the theme does not use the values below.
 
 # GITHUB: Your GitHub username
 github_username: Tanjim131
@@ -158,7 +159,7 @@ lsi: false # produce an index for related posts
 
 # Pagination
 pagination:
-  enabled: true
+  enabled: false # set to true again if you bring back a blog page
 
 related_blog_posts:
   enabled: true
@@ -246,11 +247,12 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
   - readme_preview/
+  - resume/ # private LaTeX source, not part of the site
   - vendor
+  - Work_Resume__Single_Column_.zip
 keep_files:
   - CNAME
   - .nojekyll
@@ -669,20 +671,4 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
-
-jsonresume:
-  - basics
-  - work
-  - education
-  - publications
-  - projects
-  - volunteer
-  - awards
-  - certificates
-  - skills
-  - languages
-  - interests
-  - references
+jekyll_get_json: [] # nothing to load; the CV page reads _data/cv.yml

@@ -1,97 +1,90 @@
-- title: General Information
-  type: map
-  contents:
-    - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
+# Text of the CV page (/cv/). It mirrors the one-page resume in assets/pdf/,
+# so update both when the resume changes.
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: Ph.D. in Computer Science
+      institution: Colorado State University
+      location: Fort Collins, CO
+      year: Jan 2025 –<br>Dec 2028
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
+        - "GPA: 4.0/4.0 (expected completion: December 2028)"
+    - title: M.S. in Computer Science
+      institution: Colorado State University
+      location: Fort Collins, CO
+      year: Aug 2022 –<br>Oct 2024
       description:
-        - Description 1.
-        - Description 2.
+        - "GPA: 4.0/4.0"
 
 - title: Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Graduate Research Assistant
+      institution: Big Data Lab, Colorado State University
+      location: Fort Collins, CO
+      year: Jan 2025 –<br>Present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
+        - Designed a channel-grouped Masked Autoencoder with composite reconstruction loss and HOG-based adaptive masking for hyperspectral imagery; improved reconstruction quality (−73% MAE, ~+10 dB PSNR) and reduced downstream classification error by 6.6% vs. ResNet-50
+        - Built a reproducible training/evaluation pipeline (config-driven experiments, systematic ablations, checkpoint management, metrics visualization) optimized for GPU runs on large-scale satellite datasets
+        - Developing a distribution shift-aware evaluation framework for foundation models in Earth observation, benchmarking robustness across sensor/season/resolution changes with diagnostics for out-of-distribution generalization and test-time adaptation
+    - title: Software Engineer
+      institution: Chaldal (Y Combinator 2015)
+      location: Dhaka, Bangladesh
+      year: Feb 2021 –<br>May 2022
       description:
-        - Description 1.
-        - Description 2.
+        - Owned the backend for a perishable supply-chain product (two-person team); contributed to +66% order volume and +113% revenue by improving system reliability and delivering algorithmic optimizations
+        - Engineered a warehouse sorting algorithm and geocoding/reverse-geocoding API (Apache Lucene, handling 50k daily requests), demonstrating algorithm design at scale and low-latency system thinking
+        - Improved OpenStreetMap import pipeline to support bulk updates with zero SQL Server downtime
+        - "Stack: F#, C#, .NET, Apache Lucene, SQL Server"
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
+- title: Selected Publications
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: '<a href="https://arxiv.org/abs/2609.23427">RSPDBench: Benchmarking Vision Foundation Models on Earth Observation Tasks Under Physically Grounded Remote-Sensing Product Degradations</a>'
+      year: WACV 2027
+      description:
+        - Accepted, Round 1; first author
+    - title: '<a href="https://arxiv.org/abs/2508.09453">HyperKD: Distilling Cross-Spectral Knowledge in Masked Autoencoders via Inverse Domain Shift with Spatial-Aware Masking and Specialized Loss</a>'
+      year: DSAA 2025
+      description:
+        - Best Paper Award
+    - title: '<a href="https://arxiv.org/abs/2508.07020">TerraMAE: Learning Spatial-Spectral Representations from Hyperspectral Earth Observation Data via Adaptive Masked Autoencoders</a>'
+      year: SIGSPATIAL<br>2025
+      description:
+        - Short paper; first author
+    - title: '<a href="https://arxiv.org/abs/2510.23124">DEEPSALT: Bridging Laboratory and Satellite Spectra through Domain Adaptation and Knowledge Distillation for Large-Scale Soil Salinity Estimation</a>'
+      year: BigData<br>2025
+      description:
+        - Accepted
 
-- title: Honors and Awards
+- title: Highlighted Projects
   type: time_table
   contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
+    - title: Physics-Guided Multi-Task Deep Learning for Spatiotemporal Forecasting (APSIM)
+      year: Jan 2025 –<br>Present
+      description:
+        - Developing a science-constrained deep learning framework for multimodal spatiotemporal forecasting that fuses satellite imagery, sensor time series, gridded climate products, and terrain covariates; designed a cross-domain temporal generalization pipeline with physics-based output bounding to enforce plausible prediction ranges
+        - Building a high-resolution spatial inference pipeline (30 m × 30 m, refreshed every 2–3 days) that produces spatially continuous predictions from heterogeneous, nationally available inputs (Landsat/Sentinel-2, GridMET, SSURGO/DEM)
+    - title: '<a href="https://github.com/Tanjim131/License-Plate-Recognition">License Plate Recognition</a> (Python, YOLOv5, OpenCV)'
+      year: Aug 2022 –<br>Dec 2022
+      description:
+        - End-to-end detection-to-OCR pipeline (YOLOv5 + contour-based character segmentation) for automatic license plate recognition with reproducible inference and evaluation
 
-- title: Academic Interests
-  type: nested_list
+- title: Technical Skills
+  type: map
   contents:
-    - title: Topic 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
+    - name: Languages
+      value: "Python, C, C++, Java, SQL, C#, F#"
+    - name: ML / Deep Learning
+      value: PyTorch, Vision Transformers, Masked Autoencoders, CNNs (ResNet, YOLO, TCN)
+    - name: Software Frameworks
+      value: Spring Boot, React, Apache Spark, Apache Hadoop
+    - name: Systems & Tools
+      value: Linux, Git, SQL Server, NumPy, Pandas, OpenCV, .NET, Azure DevOps
 
-- title: Other Interests
+- title: Service
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - "Reviewer: Journal of Electronic Testing: Theory and Applications (JETTA, Springer)"
+    - "Reviewer: Journal of Cyber Security Technology (Taylor & Francis)"

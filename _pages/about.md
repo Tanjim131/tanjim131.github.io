@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 # subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
@@ -25,13 +25,13 @@ simple_news:
   enabled: true
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
 I am a second-year Ph.D. student at Colorado State University, advised by [Prof. Sangmi Lee Pallickara](https://www.cs.colostate.edu/~sangmi/).
 
-My research centers on ...
+My research centers on deep learning for Earth observation: masked autoencoders for hyperspectral imagery, the robustness of vision foundation models on degraded satellite data, and physics-guided models for soil moisture.
 
 Prior to my Ph.D., I worked as a software engineer at [Chaldal](https://chaldal.tech/) (Y Combinator 2015).

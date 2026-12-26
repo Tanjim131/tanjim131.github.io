@@ -11,3 +11,7 @@ assets/libs/
 node_modules/
 vendor
 .idea
+
+# private resume source, not for this public repository
+resume/
+Work_Resume__Single_Column_.zip
