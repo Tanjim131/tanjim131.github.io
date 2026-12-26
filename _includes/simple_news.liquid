@@ -1,6 +1,7 @@
 {% assign is_about_page = page.url == "/" or page.url contains "about" %}
 
 {% if is_about_page %}
+  <div class="scroll-wrap">
   <div class="scroll-box">
 {% endif %}
 
@@ -15,8 +16,30 @@
 
 {% if is_about_page %}
   </div>
+  </div>
 
   <style>
+    .scroll-wrap {
+      position: relative;
+    }
+
+    /* fade at the bottom hints that the list continues; hidden once scrolled to the end */
+    .scroll-wrap::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 12px;
+      bottom: 0;
+      height: 48px;
+      background: linear-gradient(to bottom, transparent, var(--global-bg-color));
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+
+    .scroll-wrap.at-end::after {
+      opacity: 0;
+    }
+
     .scroll-box {
       max-height: 200px;
       overflow-y: auto;
@@ -25,11 +48,16 @@
       line-height: 1.4;
     }
 
-    .scroll-box::-webkit-scrollbar {
-      width: 0px;
+    /* Firefox only: in Chrome/Edge these properties would override the
+       ::-webkit-scrollbar styles below and bring back auto-hiding overlay scrollbars */
+    @supports (-moz-appearance: none) {
+      .scroll-box {
+        scrollbar-width: thin;
+        scrollbar-color: #999 transparent;
+      }
     }
 
-    .scroll-box:hover::-webkit-scrollbar {
+    .scroll-box::-webkit-scrollbar {
       width: 8px;
     }
 
@@ -48,4 +76,16 @@
       background-color: #666;
     }
   </style>
+
+  <script>
+    document.querySelectorAll(".scroll-wrap").forEach(function (wrap) {
+      var box = wrap.querySelector(".scroll-box");
+      function update() {
+        wrap.classList.toggle("at-end", box.scrollTop + box.clientHeight >= box.scrollHeight - 2);
+      }
+      box.addEventListener("scroll", update, { passive: true });
+      window.addEventListener("resize", update);
+      update();
+    });
+  </script>
 {% endif %}

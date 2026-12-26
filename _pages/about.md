@@ -6,7 +6,7 @@ permalink: /
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: tanjim.jpg
   image_circular: false # crops the image to make it circular
   # more_info: >
   #   <p>555 your office number</p>
@@ -30,7 +30,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a first-year Ph.D. student at Colorado State University, advised by [Prof. Sangmi Lee Pallickara](https://www.cs.colostate.edu/~sangmi/).
+I am a second-year Ph.D. student at Colorado State University, advised by [Prof. Sangmi Lee Pallickara](https://www.cs.colostate.edu/~sangmi/).
 
 My research centers on ...
 
